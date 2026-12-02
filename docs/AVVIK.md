@@ -2,6 +2,35 @@
 
 Deviations from current Flutter stable for Navigation. Each entry records what changed, why, which files, the sha256, the off switch, and the rollback.
 
+## 2026-12-02 — Developer tag uses id io.github.isyourbrainfoss
+
+### What
+
+AppStream metadata now uses the modern `<developer id="io.github.isyourbrainfoss"><name>isyourbrainfoss</name></developer>` element instead of the legacy `<developer_name>`. The name shown in Bazaar was already `isyourbrainfoss`.
+
+### Why
+
+The other apps in the signed Flatpak repo use this tag, so the catalog can carry the same developer id.
+
+### Files
+
+- `flatpak/com.isyourbrainfoss.Navigation.metainfo.xml`
+- `docs/AVVIK.md`
+
+### sha256
+
+| File | sha256 |
+| --- | --- |
+| `flatpak/com.isyourbrainfoss.Navigation.metainfo.xml` | `2abdcd5fe0010610564eb1b2f18adec63d59a548dbff8b93bb67a71aeed4c28a` |
+
+### Off switch
+
+None.
+
+### Rollback
+
+Revert this entry's commit.
+
 ## 2026-11-21 — Pin Flutter 3.47.8 (no Wayland subsurface renderer)
 
 ### What
